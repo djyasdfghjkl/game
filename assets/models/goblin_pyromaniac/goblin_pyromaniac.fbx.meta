@@ -1,0 +1,1252 @@
+{
+  "ver": "2.3.14",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9",
+  "files": [
+    "__original-animation-0.bin",
+    "__original-animation-1.bin",
+    "__original-animation-2.bin",
+    "__original-animation-3.bin",
+    "__original-animation-4.bin",
+    "__original-animation-5.bin",
+    "__original-animation-6.bin"
+  ],
+  "subMetas": {
+    "30732": {
+      "importer": "gltf-skeleton",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@30732",
+      "displayName": "",
+      "id": "30732",
+      "name": "UnnamedSkeleton-0.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 23
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "42391": {
+      "importer": "gltf-mesh",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@42391",
+      "displayName": "",
+      "id": "42391",
+      "name": "Pyro_Body.mesh",
+      "userData": {
+        "gltfIndex": 10,
+        "triangleCount": 2420
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "57146": {
+      "importer": "gltf-animation",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@57146",
+      "displayName": "",
+      "id": "57146",
+      "name": "Walk.animation",
+      "userData": {
+        "gltfIndex": 1,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.2916666269302368
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "62756": {
+      "importer": "gltf-skeleton",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@62756",
+      "displayName": "",
+      "id": "62756",
+      "name": "UnnamedSkeleton-5.skeleton",
+      "userData": {
+        "gltfIndex": 5,
+        "jointsLength": 23
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ba83c": {
+      "importer": "gltf-mesh",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@ba83c",
+      "displayName": "",
+      "id": "ba83c",
+      "name": "BeltBomb_0_Body.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 400
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d6f08": {
+      "importer": "gltf-mesh",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@d6f08",
+      "displayName": "",
+      "id": "d6f08",
+      "name": "BeltBomb_1_Body.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 400
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "32d31": {
+      "importer": "gltf-mesh",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@32d31",
+      "displayName": "",
+      "id": "32d31",
+      "name": "BeltBomb_2_Body.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 400
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1efcc": {
+      "importer": "gltf-mesh",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@1efcc",
+      "displayName": "",
+      "id": "1efcc",
+      "name": "BeltBomb_3_Body.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 400
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f4846": {
+      "importer": "gltf-mesh",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@f4846",
+      "displayName": "",
+      "id": "f4846",
+      "name": "Torch_Handle.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 144
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "885df": {
+      "importer": "gltf-mesh",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@885df",
+      "displayName": "",
+      "id": "885df",
+      "name": "HeldBomb_Body.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 380
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "059f2": {
+      "importer": "gltf-mesh",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@059f2",
+      "displayName": "",
+      "id": "059f2",
+      "name": "FuelTank_Main.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 844
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a6136": {
+      "importer": "gltf-mesh",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@a6136",
+      "displayName": "",
+      "id": "a6136",
+      "name": "Pyro_BackFrame.mesh",
+      "userData": {
+        "gltfIndex": 7,
+        "triangleCount": 224
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "74d03": {
+      "importer": "gltf-mesh",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@74d03",
+      "displayName": "",
+      "id": "74d03",
+      "name": "Pyro_Belt.mesh",
+      "userData": {
+        "gltfIndex": 8,
+        "triangleCount": 240
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5049d": {
+      "importer": "gltf-mesh",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@5049d",
+      "displayName": "",
+      "id": "5049d",
+      "name": "Pyro_BeltBuckle.mesh",
+      "userData": {
+        "gltfIndex": 9,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8e252": {
+      "importer": "gltf-mesh",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@8e252",
+      "displayName": "",
+      "id": "8e252",
+      "name": "Pyro_ChestBuckle.mesh",
+      "userData": {
+        "gltfIndex": 11,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "521c5": {
+      "importer": "gltf-mesh",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@521c5",
+      "displayName": "",
+      "id": "521c5",
+      "name": "Pyro_GoggleCrack.mesh",
+      "userData": {
+        "gltfIndex": 12,
+        "triangleCount": 80
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7e244": {
+      "importer": "gltf-mesh",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@7e244",
+      "displayName": "",
+      "id": "7e244",
+      "name": "Pyro_GoggleFrame.mesh",
+      "userData": {
+        "gltfIndex": 13,
+        "triangleCount": 140
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ace35": {
+      "importer": "gltf-mesh",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@ace35",
+      "displayName": "",
+      "id": "ace35",
+      "name": "Pyro_GoggleLens.mesh",
+      "userData": {
+        "gltfIndex": 14,
+        "triangleCount": 392
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bfcf9": {
+      "importer": "gltf-mesh",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@bfcf9",
+      "displayName": "",
+      "id": "bfcf9",
+      "name": "Pyro_GoggleStrap.mesh",
+      "userData": {
+        "gltfIndex": 15,
+        "triangleCount": 240
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "72a80": {
+      "importer": "gltf-mesh",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@72a80",
+      "displayName": "",
+      "id": "72a80",
+      "name": "Pyro_Harness.mesh",
+      "userData": {
+        "gltfIndex": 16,
+        "triangleCount": 144
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "07305": {
+      "importer": "gltf-mesh",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@07305",
+      "displayName": "",
+      "id": "07305",
+      "name": "Pyro_Head.mesh",
+      "userData": {
+        "gltfIndex": 17,
+        "triangleCount": 708
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "60acd": {
+      "importer": "gltf-mesh",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@60acd",
+      "displayName": "",
+      "id": "60acd",
+      "name": "Pyro_Loincloth.mesh",
+      "userData": {
+        "gltfIndex": 18,
+        "triangleCount": 24
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4c610": {
+      "importer": "gltf-mesh",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@4c610",
+      "displayName": "",
+      "id": "4c610",
+      "name": "Pyro_Mouth.mesh",
+      "userData": {
+        "gltfIndex": 19,
+        "triangleCount": 168
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8250f": {
+      "importer": "gltf-mesh",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@8250f",
+      "displayName": "",
+      "id": "8250f",
+      "name": "Pyro_Teeth.mesh",
+      "userData": {
+        "gltfIndex": 20,
+        "triangleCount": 180
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c2696": {
+      "importer": "gltf-animation",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@c2696",
+      "displayName": "",
+      "id": "c2696",
+      "name": "Idle.animation",
+      "userData": {
+        "gltfIndex": 0,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.9583333730697632
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "9292d": {
+      "importer": "gltf-animation",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@9292d",
+      "displayName": "",
+      "id": "9292d",
+      "name": "Run.animation",
+      "userData": {
+        "gltfIndex": 2,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.7916666865348816
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "e0707": {
+      "importer": "gltf-animation",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@e0707",
+      "displayName": "",
+      "id": "e0707",
+      "name": "Prepare.animation",
+      "userData": {
+        "gltfIndex": 3,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.2083333730697632
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "6395e": {
+      "importer": "gltf-animation",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@6395e",
+      "displayName": "",
+      "id": "6395e",
+      "name": "Throw.animation",
+      "userData": {
+        "gltfIndex": 4,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 2.125
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "6c2ab": {
+      "importer": "gltf-animation",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@6c2ab",
+      "displayName": "",
+      "id": "6c2ab",
+      "name": "Hit.animation",
+      "userData": {
+        "gltfIndex": 5,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.9583333134651184
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "ca7e4": {
+      "importer": "gltf-animation",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@ca7e4",
+      "displayName": "",
+      "id": "ca7e4",
+      "name": "Death.animation",
+      "userData": {
+        "gltfIndex": 6,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.4583333730697632
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "f1394": {
+      "importer": "gltf-skeleton",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@f1394",
+      "displayName": "",
+      "id": "f1394",
+      "name": "UnnamedSkeleton-1.skeleton",
+      "userData": {
+        "gltfIndex": 1,
+        "jointsLength": 23
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "75ee4": {
+      "importer": "gltf-skeleton",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@75ee4",
+      "displayName": "",
+      "id": "75ee4",
+      "name": "UnnamedSkeleton-2.skeleton",
+      "userData": {
+        "gltfIndex": 2,
+        "jointsLength": 23
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a72ab": {
+      "importer": "gltf-skeleton",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@a72ab",
+      "displayName": "",
+      "id": "a72ab",
+      "name": "UnnamedSkeleton-3.skeleton",
+      "userData": {
+        "gltfIndex": 3,
+        "jointsLength": 23
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2224c": {
+      "importer": "gltf-skeleton",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@2224c",
+      "displayName": "",
+      "id": "2224c",
+      "name": "UnnamedSkeleton-4.skeleton",
+      "userData": {
+        "gltfIndex": 4,
+        "jointsLength": 23
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7d08b": {
+      "importer": "gltf-skeleton",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@7d08b",
+      "displayName": "",
+      "id": "7d08b",
+      "name": "UnnamedSkeleton-6.skeleton",
+      "userData": {
+        "gltfIndex": 6,
+        "jointsLength": 23
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b5902": {
+      "importer": "gltf-skeleton",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@b5902",
+      "displayName": "",
+      "id": "b5902",
+      "name": "UnnamedSkeleton-7.skeleton",
+      "userData": {
+        "gltfIndex": 7,
+        "jointsLength": 23
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2d5df": {
+      "importer": "gltf-skeleton",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@2d5df",
+      "displayName": "",
+      "id": "2d5df",
+      "name": "UnnamedSkeleton-8.skeleton",
+      "userData": {
+        "gltfIndex": 8,
+        "jointsLength": 23
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8feb8": {
+      "importer": "gltf-skeleton",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@8feb8",
+      "displayName": "",
+      "id": "8feb8",
+      "name": "UnnamedSkeleton-9.skeleton",
+      "userData": {
+        "gltfIndex": 9,
+        "jointsLength": 23
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ad32d": {
+      "importer": "gltf-skeleton",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@ad32d",
+      "displayName": "",
+      "id": "ad32d",
+      "name": "UnnamedSkeleton-10.skeleton",
+      "userData": {
+        "gltfIndex": 10,
+        "jointsLength": 23
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "df8aa": {
+      "importer": "gltf-skeleton",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@df8aa",
+      "displayName": "",
+      "id": "df8aa",
+      "name": "UnnamedSkeleton-11.skeleton",
+      "userData": {
+        "gltfIndex": 11,
+        "jointsLength": 23
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2bf59": {
+      "importer": "gltf-skeleton",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@2bf59",
+      "displayName": "",
+      "id": "2bf59",
+      "name": "UnnamedSkeleton-12.skeleton",
+      "userData": {
+        "gltfIndex": 12,
+        "jointsLength": 23
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "531c4": {
+      "importer": "gltf-skeleton",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@531c4",
+      "displayName": "",
+      "id": "531c4",
+      "name": "UnnamedSkeleton-13.skeleton",
+      "userData": {
+        "gltfIndex": 13,
+        "jointsLength": 23
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "48b02": {
+      "importer": "gltf-embeded-image",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@48b02",
+      "displayName": "",
+      "id": "48b02",
+      "name": "base_color_texture.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "7d6ab": {
+      "importer": "texture",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@7d6ab",
+      "displayName": "",
+      "id": "7d6ab",
+      "name": "base_color_texture.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "5104eb15-376e-4a7d-8f1f-7738de856ad9@48b02"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4ac18": {
+      "importer": "gltf-material",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@4ac18",
+      "displayName": "",
+      "id": "4ac18",
+      "name": "Pyro_Iron.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7f152": {
+      "importer": "gltf-material",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@7f152",
+      "displayName": "",
+      "id": "7f152",
+      "name": "Pyro_Brass.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "25beb": {
+      "importer": "gltf-material",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@25beb",
+      "displayName": "",
+      "id": "25beb",
+      "name": "Pyro_Fuse.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c5490": {
+      "importer": "gltf-material",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@c5490",
+      "displayName": "",
+      "id": "c5490",
+      "name": "Pyro_Leather.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c045b": {
+      "importer": "gltf-material",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@c045b",
+      "displayName": "",
+      "id": "c045b",
+      "name": "Pyro_Wood.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "57cc6": {
+      "importer": "gltf-material",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@57cc6",
+      "displayName": "",
+      "id": "57cc6",
+      "name": "Pyro_Cloth.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8230e": {
+      "importer": "gltf-material",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@8230e",
+      "displayName": "",
+      "id": "8230e",
+      "name": "Pyro_RustTank.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "047e7": {
+      "importer": "gltf-material",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@047e7",
+      "displayName": "",
+      "id": "047e7",
+      "name": "Pyro_Body_Baked.material",
+      "userData": {
+        "gltfIndex": 7
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dd1db": {
+      "importer": "gltf-material",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@dd1db",
+      "displayName": "",
+      "id": "dd1db",
+      "name": "Pyro_Crack.material",
+      "userData": {
+        "gltfIndex": 8
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "05964": {
+      "importer": "gltf-material",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@05964",
+      "displayName": "",
+      "id": "05964",
+      "name": "Pyro_GoggleLens.material",
+      "userData": {
+        "gltfIndex": 9
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "56e4e": {
+      "importer": "gltf-material",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@56e4e",
+      "displayName": "",
+      "id": "56e4e",
+      "name": "Pyro_Skin.material",
+      "userData": {
+        "gltfIndex": 10
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "24ada": {
+      "importer": "gltf-material",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@24ada",
+      "displayName": "",
+      "id": "24ada",
+      "name": "Pyro_MouthDark.material",
+      "userData": {
+        "gltfIndex": 11
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "29c64": {
+      "importer": "gltf-material",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@29c64",
+      "displayName": "",
+      "id": "29c64",
+      "name": "Pyro_Teeth.material",
+      "userData": {
+        "gltfIndex": 12
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "47ce1": {
+      "importer": "gltf-scene",
+      "uuid": "5104eb15-376e-4a7d-8f1f-7738de856ad9@47ce1",
+      "displayName": "",
+      "id": "47ce1",
+      "name": "goblin_pyromaniac.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "base_color_texture",
+        "uri": "5104eb15-376e-4a7d-8f1f-7738de856ad9@48b02"
+      }
+    ],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "animationImportSettings": [
+      {
+        "name": "Idle",
+        "duration": 1.9583333730697632,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Idle",
+            "from": 0,
+            "to": 1.9583333730697632,
+            "wrapMode": 2,
+            "previousId": "c2696"
+          }
+        ]
+      },
+      {
+        "name": "Walk",
+        "duration": 1.2916666269302368,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Walk",
+            "from": 0,
+            "to": 1.2916666269302368,
+            "wrapMode": 2,
+            "previousId": "57146"
+          }
+        ]
+      },
+      {
+        "name": "Run",
+        "duration": 0.7916666865348816,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Run",
+            "from": 0,
+            "to": 0.7916666865348816,
+            "wrapMode": 2,
+            "previousId": "9292d"
+          }
+        ]
+      },
+      {
+        "name": "Prepare",
+        "duration": 1.2083333730697632,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Prepare",
+            "from": 0,
+            "to": 1.2083333730697632,
+            "wrapMode": 2,
+            "previousId": "e0707"
+          }
+        ]
+      },
+      {
+        "name": "Throw",
+        "duration": 2.125,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Throw",
+            "from": 0,
+            "to": 2.125,
+            "wrapMode": 2,
+            "previousId": "6395e"
+          }
+        ]
+      },
+      {
+        "name": "Hit",
+        "duration": 0.9583333134651184,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Hit",
+            "from": 0,
+            "to": 0.9583333134651184,
+            "wrapMode": 2,
+            "previousId": "6c2ab"
+          }
+        ]
+      },
+      {
+        "name": "Death",
+        "duration": 1.4583333730697632,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Death",
+            "from": 0,
+            "to": 1.4583333730697632,
+            "wrapMode": 2,
+            "previousId": "ca7e4"
+          }
+        ]
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@ba83c",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@d6f08",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@32d31",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@1efcc",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@f4846",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@885df",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@059f2",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@a6136",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@74d03",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@5049d",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@42391",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@8e252",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@521c5",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@7e244",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@ace35",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@bfcf9",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@72a80",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@07305",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@60acd",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@4c610",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@8250f"
+      ],
+      "skeletons": [
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@30732",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@f1394",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@75ee4",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@a72ab",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@2224c",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@62756",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@7d08b",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@b5902",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@2d5df",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@8feb8",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@ad32d",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@df8aa",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@2bf59",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@531c4"
+      ],
+      "textures": [
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@7d6ab"
+      ],
+      "materials": [
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@4ac18",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@7f152",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@25beb",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@c5490",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@c045b",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@57cc6",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@8230e",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@047e7",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@dd1db",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@05964",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@56e4e",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@24ada",
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@29c64"
+      ],
+      "scenes": [
+        "5104eb15-376e-4a7d-8f1f-7738de856ad9@47ce1"
+      ]
+    }
+  }
+}

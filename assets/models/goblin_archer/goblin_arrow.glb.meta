@@ -1,0 +1,110 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "46640056-c01d-44b5-9494-4f0faf0e90d8",
+  "files": [],
+  "subMetas": {
+    "60170": {
+      "importer": "gltf-scene",
+      "uuid": "46640056-c01d-44b5-9494-4f0faf0e90d8@60170",
+      "displayName": "",
+      "id": "60170",
+      "name": "goblin_arrow.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "da42f": {
+      "importer": "gltf-mesh",
+      "uuid": "46640056-c01d-44b5-9494-4f0faf0e90d8@da42f",
+      "displayName": "",
+      "id": "da42f",
+      "name": "Goblin_Arrow_Shaft.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 212
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "48b3f": {
+      "importer": "gltf-material",
+      "uuid": "46640056-c01d-44b5-9494-4f0faf0e90d8@48b3f",
+      "displayName": "",
+      "id": "48b3f",
+      "name": "M_Archer_Wood_Clean.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fe101": {
+      "importer": "gltf-material",
+      "uuid": "46640056-c01d-44b5-9494-4f0faf0e90d8@fe101",
+      "displayName": "",
+      "id": "fe101",
+      "name": "M_Archer_Feather_Clean.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "46640056-c01d-44b5-9494-4f0faf0e90d8@da42f"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "46640056-c01d-44b5-9494-4f0faf0e90d8@48b3f",
+        "46640056-c01d-44b5-9494-4f0faf0e90d8@fe101"
+      ],
+      "scenes": [
+        "46640056-c01d-44b5-9494-4f0faf0e90d8@60170"
+      ]
+    }
+  }
+}

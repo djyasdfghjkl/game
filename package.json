@@ -1,0 +1,13 @@
+{
+  "name": "goblin-clash-minigame",
+  "uuid": "5c6dbb6b-a0dd-4cd1-a4b0-9b1f67954d37",
+  "version": "3.8.8",
+  "creator": {
+    "version": "3.8.8"
+  },
+  "private": true,
+  "description": "Goblin-themed 3D WeChat minigame built with Cocos Creator",
+  "scripts": {
+    "open": "/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/MacOS/CocosCreator --path ."
+  }
+}

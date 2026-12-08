@@ -1,0 +1,268 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "a767b37a-06a0-4048-a7fd-dddeeb6159c3",
+  "files": [],
+  "subMetas": {
+    "2f6d1": {
+      "importer": "gltf-mesh",
+      "uuid": "a767b37a-06a0-4048-a7fd-dddeeb6159c3@2f6d1",
+      "displayName": "",
+      "id": "2f6d1",
+      "name": "Cube.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 44
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "12b8b": {
+      "importer": "gltf-mesh",
+      "uuid": "a767b37a-06a0-4048-a7fd-dddeeb6159c3@12b8b",
+      "displayName": "",
+      "id": "12b8b",
+      "name": "Torus.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 144
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a5f69": {
+      "importer": "gltf-mesh",
+      "uuid": "a767b37a-06a0-4048-a7fd-dddeeb6159c3@a5f69",
+      "displayName": "",
+      "id": "a5f69",
+      "name": "Body_Head.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 6666
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "baf44": {
+      "importer": "gltf-mesh",
+      "uuid": "a767b37a-06a0-4048-a7fd-dddeeb6159c3@baf44",
+      "displayName": "",
+      "id": "baf44",
+      "name": "Weapon_Handle.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 736
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f1ecf": {
+      "importer": "gltf-embeded-image",
+      "uuid": "a767b37a-06a0-4048-a7fd-dddeeb6159c3@f1ecf",
+      "displayName": "",
+      "id": "f1ecf",
+      "name": "goblin_basecolor_512.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "e39f7": {
+      "importer": "texture",
+      "uuid": "a767b37a-06a0-4048-a7fd-dddeeb6159c3@e39f7",
+      "displayName": "",
+      "id": "e39f7",
+      "name": "UnnamedTexture.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "linear",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "a767b37a-06a0-4048-a7fd-dddeeb6159c3@f1ecf"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "858a6": {
+      "importer": "gltf-material",
+      "uuid": "a767b37a-06a0-4048-a7fd-dddeeb6159c3@858a6",
+      "displayName": "",
+      "id": "858a6",
+      "name": "M_Bronze.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9b3dc": {
+      "importer": "gltf-material",
+      "uuid": "a767b37a-06a0-4048-a7fd-dddeeb6159c3@9b3dc",
+      "displayName": "",
+      "id": "9b3dc",
+      "name": "M_Goblin_Atlas.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5470c": {
+      "importer": "gltf-material",
+      "uuid": "a767b37a-06a0-4048-a7fd-dddeeb6159c3@5470c",
+      "displayName": "",
+      "id": "5470c",
+      "name": "M_Wood_Handle.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1da06": {
+      "importer": "gltf-material",
+      "uuid": "a767b37a-06a0-4048-a7fd-dddeeb6159c3@1da06",
+      "displayName": "",
+      "id": "1da06",
+      "name": "M_Leather_Tan.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0eec8": {
+      "importer": "gltf-material",
+      "uuid": "a767b37a-06a0-4048-a7fd-dddeeb6159c3@0eec8",
+      "displayName": "",
+      "id": "0eec8",
+      "name": "M_Iron_Forged.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c298e": {
+      "importer": "gltf-scene",
+      "uuid": "a767b37a-06a0-4048-a7fd-dddeeb6159c3@c298e",
+      "displayName": "",
+      "id": "c298e",
+      "name": "goblin_warrior_v2.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "goblin_basecolor_512",
+        "uri": "a767b37a-06a0-4048-a7fd-dddeeb6159c3@f1ecf"
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a767b37a-06a0-4048-a7fd-dddeeb6159c3@2f6d1",
+        "a767b37a-06a0-4048-a7fd-dddeeb6159c3@12b8b",
+        "a767b37a-06a0-4048-a7fd-dddeeb6159c3@a5f69",
+        "a767b37a-06a0-4048-a7fd-dddeeb6159c3@baf44"
+      ],
+      "skeletons": [],
+      "textures": [
+        "a767b37a-06a0-4048-a7fd-dddeeb6159c3@e39f7"
+      ],
+      "materials": [
+        "a767b37a-06a0-4048-a7fd-dddeeb6159c3@858a6",
+        "a767b37a-06a0-4048-a7fd-dddeeb6159c3@9b3dc",
+        "a767b37a-06a0-4048-a7fd-dddeeb6159c3@5470c",
+        "a767b37a-06a0-4048-a7fd-dddeeb6159c3@1da06",
+        "a767b37a-06a0-4048-a7fd-dddeeb6159c3@0eec8"
+      ],
+      "scenes": [
+        "a767b37a-06a0-4048-a7fd-dddeeb6159c3@c298e"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1341 @@
+{
+  "ver": "2.3.14",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "116df180-9189-408a-9323-5ac1065dc309",
+  "files": [
+    "__original-animation-0.bin",
+    "__original-animation-1.bin",
+    "__original-animation-2.bin",
+    "__original-animation-3.bin",
+    "__original-animation-4.bin",
+    "__original-animation-5.bin",
+    "__original-animation-6.bin"
+  ],
+  "subMetas": {
+    "10376": {
+      "importer": "gltf-material",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@10376",
+      "displayName": "",
+      "id": "10376",
+      "name": "M_Spearman_EyePupil.material",
+      "userData": {
+        "gltfIndex": 12
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "30732": {
+      "importer": "gltf-skeleton",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@30732",
+      "displayName": "",
+      "id": "30732",
+      "name": "UnnamedSkeleton-0.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 19
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "57146": {
+      "importer": "gltf-animation",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@57146",
+      "displayName": "",
+      "id": "57146",
+      "name": "Walk.animation",
+      "userData": {
+        "gltfIndex": 1,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.2916666269302368
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "62756": {
+      "importer": "gltf-skeleton",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@62756",
+      "displayName": "",
+      "id": "62756",
+      "name": "UnnamedSkeleton-5.skeleton",
+      "userData": {
+        "gltfIndex": 5,
+        "jointsLength": 19
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "94225": {
+      "importer": "gltf-mesh",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@94225",
+      "displayName": "",
+      "id": "94225",
+      "name": "Goblin_Spear_BonePin.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "411fc": {
+      "importer": "gltf-mesh",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@411fc",
+      "displayName": "",
+      "id": "411fc",
+      "name": "Goblin_Spear_Head.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cf4f5": {
+      "importer": "gltf-mesh",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@cf4f5",
+      "displayName": "",
+      "id": "cf4f5",
+      "name": "Goblin_Spear_Lashing.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 216
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c6954": {
+      "importer": "gltf-mesh",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@c6954",
+      "displayName": "",
+      "id": "c6954",
+      "name": "Goblin_Spear_Shaft.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 36
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5e09c": {
+      "importer": "gltf-mesh",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@5e09c",
+      "displayName": "",
+      "id": "5e09c",
+      "name": "Goblin_Spear_TailCap.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 56
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f0990": {
+      "importer": "gltf-mesh",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@f0990",
+      "displayName": "",
+      "id": "f0990",
+      "name": "Goblin_Spearman_Body.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 1650
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9b76f": {
+      "importer": "gltf-mesh",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@9b76f",
+      "displayName": "",
+      "id": "9b76f",
+      "name": "Spearman_BeltBones.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 148
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eb6b9": {
+      "importer": "gltf-mesh",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@eb6b9",
+      "displayName": "",
+      "id": "eb6b9",
+      "name": "Spearman_BonePauldron.mesh",
+      "userData": {
+        "gltfIndex": 7,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "deb51": {
+      "importer": "gltf-mesh",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@deb51",
+      "displayName": "",
+      "id": "deb51",
+      "name": "Spearman_ChestArmor.mesh",
+      "userData": {
+        "gltfIndex": 8,
+        "triangleCount": 92
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "db199": {
+      "importer": "gltf-mesh",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@db199",
+      "displayName": "",
+      "id": "db199",
+      "name": "Spearman_Eyes.mesh",
+      "userData": {
+        "gltfIndex": 9,
+        "triangleCount": 200
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a8b00": {
+      "importer": "gltf-mesh",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@a8b00",
+      "displayName": "",
+      "id": "a8b00",
+      "name": "Spearman_Fangs.mesh",
+      "userData": {
+        "gltfIndex": 10,
+        "triangleCount": 40
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c7743": {
+      "importer": "gltf-mesh",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@c7743",
+      "displayName": "",
+      "id": "c7743",
+      "name": "Spearman_HeaddressBand.mesh",
+      "userData": {
+        "gltfIndex": 11,
+        "triangleCount": 320
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a99f": {
+      "importer": "gltf-mesh",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@1a99f",
+      "displayName": "",
+      "id": "1a99f",
+      "name": "Spearman_HeaddressBones.mesh",
+      "userData": {
+        "gltfIndex": 12,
+        "triangleCount": 52
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3c43c": {
+      "importer": "gltf-mesh",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@3c43c",
+      "displayName": "",
+      "id": "3c43c",
+      "name": "Spearman_HeaddressCloth.mesh",
+      "userData": {
+        "gltfIndex": 13,
+        "triangleCount": 24
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "171f2": {
+      "importer": "gltf-mesh",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@171f2",
+      "displayName": "",
+      "id": "171f2",
+      "name": "Spearman_LegWrap_L.mesh",
+      "userData": {
+        "gltfIndex": 14,
+        "triangleCount": 116
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dcaa1": {
+      "importer": "gltf-mesh",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@dcaa1",
+      "displayName": "",
+      "id": "dcaa1",
+      "name": "Spearman_LegWrap_R.mesh",
+      "userData": {
+        "gltfIndex": 15,
+        "triangleCount": 116
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5f41f": {
+      "importer": "gltf-mesh",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@5f41f",
+      "displayName": "",
+      "id": "5f41f",
+      "name": "Spearman_Loincloth.mesh",
+      "userData": {
+        "gltfIndex": 16,
+        "triangleCount": 24
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7d129": {
+      "importer": "gltf-mesh",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@7d129",
+      "displayName": "",
+      "id": "7d129",
+      "name": "Spearman_Mouth.mesh",
+      "userData": {
+        "gltfIndex": 17,
+        "triangleCount": 100
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9d581": {
+      "importer": "gltf-mesh",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@9d581",
+      "displayName": "",
+      "id": "9d581",
+      "name": "Spearman_Pupils.mesh",
+      "userData": {
+        "gltfIndex": 18,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2bf2e": {
+      "importer": "gltf-mesh",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@2bf2e",
+      "displayName": "",
+      "id": "2bf2e",
+      "name": "Spearman_RopeBelt.mesh",
+      "userData": {
+        "gltfIndex": 19,
+        "triangleCount": 320
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c2696": {
+      "importer": "gltf-animation",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@c2696",
+      "displayName": "",
+      "id": "c2696",
+      "name": "Idle.animation",
+      "userData": {
+        "gltfIndex": 0,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.9583333730697632
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "9292d": {
+      "importer": "gltf-animation",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@9292d",
+      "displayName": "",
+      "id": "9292d",
+      "name": "Run.animation",
+      "userData": {
+        "gltfIndex": 2,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.7916666865348816
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "2cd1c": {
+      "importer": "gltf-animation",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@2cd1c",
+      "displayName": "",
+      "id": "2cd1c",
+      "name": "Attack.animation",
+      "userData": {
+        "gltfIndex": 3,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.2083333730697632
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "0d401": {
+      "importer": "gltf-animation",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@0d401",
+      "displayName": "",
+      "id": "0d401",
+      "name": "HeavyAttack.animation",
+      "userData": {
+        "gltfIndex": 4,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.7083333730697632
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "6c2ab": {
+      "importer": "gltf-animation",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@6c2ab",
+      "displayName": "",
+      "id": "6c2ab",
+      "name": "Hit.animation",
+      "userData": {
+        "gltfIndex": 5,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.7916666865348816
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "ca7e4": {
+      "importer": "gltf-animation",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@ca7e4",
+      "displayName": "",
+      "id": "ca7e4",
+      "name": "Death.animation",
+      "userData": {
+        "gltfIndex": 6,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.5416666269302368
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "f1394": {
+      "importer": "gltf-skeleton",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@f1394",
+      "displayName": "",
+      "id": "f1394",
+      "name": "UnnamedSkeleton-1.skeleton",
+      "userData": {
+        "gltfIndex": 1,
+        "jointsLength": 19
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "75ee4": {
+      "importer": "gltf-skeleton",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@75ee4",
+      "displayName": "",
+      "id": "75ee4",
+      "name": "UnnamedSkeleton-2.skeleton",
+      "userData": {
+        "gltfIndex": 2,
+        "jointsLength": 19
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a72ab": {
+      "importer": "gltf-skeleton",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@a72ab",
+      "displayName": "",
+      "id": "a72ab",
+      "name": "UnnamedSkeleton-3.skeleton",
+      "userData": {
+        "gltfIndex": 3,
+        "jointsLength": 19
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2224c": {
+      "importer": "gltf-skeleton",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@2224c",
+      "displayName": "",
+      "id": "2224c",
+      "name": "UnnamedSkeleton-4.skeleton",
+      "userData": {
+        "gltfIndex": 4,
+        "jointsLength": 19
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7d08b": {
+      "importer": "gltf-skeleton",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@7d08b",
+      "displayName": "",
+      "id": "7d08b",
+      "name": "UnnamedSkeleton-6.skeleton",
+      "userData": {
+        "gltfIndex": 6,
+        "jointsLength": 19
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b5902": {
+      "importer": "gltf-skeleton",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@b5902",
+      "displayName": "",
+      "id": "b5902",
+      "name": "UnnamedSkeleton-7.skeleton",
+      "userData": {
+        "gltfIndex": 7,
+        "jointsLength": 19
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2d5df": {
+      "importer": "gltf-skeleton",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@2d5df",
+      "displayName": "",
+      "id": "2d5df",
+      "name": "UnnamedSkeleton-8.skeleton",
+      "userData": {
+        "gltfIndex": 8,
+        "jointsLength": 19
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8feb8": {
+      "importer": "gltf-skeleton",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@8feb8",
+      "displayName": "",
+      "id": "8feb8",
+      "name": "UnnamedSkeleton-9.skeleton",
+      "userData": {
+        "gltfIndex": 9,
+        "jointsLength": 19
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ad32d": {
+      "importer": "gltf-skeleton",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@ad32d",
+      "displayName": "",
+      "id": "ad32d",
+      "name": "UnnamedSkeleton-10.skeleton",
+      "userData": {
+        "gltfIndex": 10,
+        "jointsLength": 19
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "df8aa": {
+      "importer": "gltf-skeleton",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@df8aa",
+      "displayName": "",
+      "id": "df8aa",
+      "name": "UnnamedSkeleton-11.skeleton",
+      "userData": {
+        "gltfIndex": 11,
+        "jointsLength": 19
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2bf59": {
+      "importer": "gltf-skeleton",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@2bf59",
+      "displayName": "",
+      "id": "2bf59",
+      "name": "UnnamedSkeleton-12.skeleton",
+      "userData": {
+        "gltfIndex": 12,
+        "jointsLength": 19
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "531c4": {
+      "importer": "gltf-skeleton",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@531c4",
+      "displayName": "",
+      "id": "531c4",
+      "name": "UnnamedSkeleton-13.skeleton",
+      "userData": {
+        "gltfIndex": 13,
+        "jointsLength": 19
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1c110": {
+      "importer": "gltf-skeleton",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@1c110",
+      "displayName": "",
+      "id": "1c110",
+      "name": "UnnamedSkeleton-14.skeleton",
+      "userData": {
+        "gltfIndex": 14,
+        "jointsLength": 19
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0e3d2": {
+      "importer": "gltf-skeleton",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@0e3d2",
+      "displayName": "",
+      "id": "0e3d2",
+      "name": "UnnamedSkeleton-15.skeleton",
+      "userData": {
+        "gltfIndex": 15,
+        "jointsLength": 19
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "14d80": {
+      "importer": "gltf-skeleton",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@14d80",
+      "displayName": "",
+      "id": "14d80",
+      "name": "UnnamedSkeleton-16.skeleton",
+      "userData": {
+        "gltfIndex": 16,
+        "jointsLength": 19
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bf9eb": {
+      "importer": "gltf-skeleton",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@bf9eb",
+      "displayName": "",
+      "id": "bf9eb",
+      "name": "UnnamedSkeleton-17.skeleton",
+      "userData": {
+        "gltfIndex": 17,
+        "jointsLength": 19
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a3981": {
+      "importer": "gltf-skeleton",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@a3981",
+      "displayName": "",
+      "id": "a3981",
+      "name": "UnnamedSkeleton-18.skeleton",
+      "userData": {
+        "gltfIndex": 18,
+        "jointsLength": 19
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "51e63": {
+      "importer": "gltf-skeleton",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@51e63",
+      "displayName": "",
+      "id": "51e63",
+      "name": "UnnamedSkeleton-19.skeleton",
+      "userData": {
+        "gltfIndex": 19,
+        "jointsLength": 19
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "48b02": {
+      "importer": "gltf-embeded-image",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@48b02",
+      "displayName": "",
+      "id": "48b02",
+      "name": "base_color_texture.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "7d6ab": {
+      "importer": "texture",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@7d6ab",
+      "displayName": "",
+      "id": "7d6ab",
+      "name": "base_color_texture.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "116df180-9189-408a-9323-5ac1065dc309@48b02"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9a60d": {
+      "importer": "gltf-material",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@9a60d",
+      "displayName": "",
+      "id": "9a60d",
+      "name": "M_Spearman_Bone.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e8dd4": {
+      "importer": "gltf-material",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@e8dd4",
+      "displayName": "",
+      "id": "e8dd4",
+      "name": "M_Spearman_SpearHead.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7e8bd": {
+      "importer": "gltf-material",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@7e8bd",
+      "displayName": "",
+      "id": "7e8bd",
+      "name": "M_Spearman_Rope.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7ca0d": {
+      "importer": "gltf-material",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@7ca0d",
+      "displayName": "",
+      "id": "7ca0d",
+      "name": "M_Spearman_SpearWood.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0022b": {
+      "importer": "gltf-material",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@0022b",
+      "displayName": "",
+      "id": "0022b",
+      "name": "M_Spearman_Bronze.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7f6ec": {
+      "importer": "gltf-material",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@7f6ec",
+      "displayName": "",
+      "id": "7f6ec",
+      "name": "M_Spearman_Skin.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ad02f": {
+      "importer": "gltf-material",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@ad02f",
+      "displayName": "",
+      "id": "ad02f",
+      "name": "M_Spearman_LeatherDark.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "aade6": {
+      "importer": "gltf-material",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@aade6",
+      "displayName": "",
+      "id": "aade6",
+      "name": "M_Spearman_EyeYellow.material",
+      "userData": {
+        "gltfIndex": 7
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2d784": {
+      "importer": "gltf-material",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@2d784",
+      "displayName": "",
+      "id": "2d784",
+      "name": "M_Spearman_Tooth.material",
+      "userData": {
+        "gltfIndex": 8
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8fe75": {
+      "importer": "gltf-material",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@8fe75",
+      "displayName": "",
+      "id": "8fe75",
+      "name": "M_Spearman_TribalCloth.material",
+      "userData": {
+        "gltfIndex": 9
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d5746": {
+      "importer": "gltf-material",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@d5746",
+      "displayName": "",
+      "id": "d5746",
+      "name": "M_Spearman_LeatherTan.material",
+      "userData": {
+        "gltfIndex": 10
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "686ff": {
+      "importer": "gltf-material",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@686ff",
+      "displayName": "",
+      "id": "686ff",
+      "name": "M_Spearman_Mouth.material",
+      "userData": {
+        "gltfIndex": 11
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "635ab": {
+      "importer": "gltf-scene",
+      "uuid": "116df180-9189-408a-9323-5ac1065dc309@635ab",
+      "displayName": "",
+      "id": "635ab",
+      "name": "goblin_spearman.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "base_color_texture",
+        "uri": "116df180-9189-408a-9323-5ac1065dc309@48b02"
+      }
+    ],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "animationImportSettings": [
+      {
+        "name": "Idle",
+        "duration": 1.9583333730697632,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Idle",
+            "from": 0,
+            "to": 1.9583333730697632,
+            "wrapMode": 2,
+            "previousId": "c2696"
+          }
+        ]
+      },
+      {
+        "name": "Walk",
+        "duration": 1.2916666269302368,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Walk",
+            "from": 0,
+            "to": 1.2916666269302368,
+            "wrapMode": 2,
+            "previousId": "57146"
+          }
+        ]
+      },
+      {
+        "name": "Run",
+        "duration": 0.7916666865348816,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Run",
+            "from": 0,
+            "to": 0.7916666865348816,
+            "wrapMode": 2,
+            "previousId": "9292d"
+          }
+        ]
+      },
+      {
+        "name": "Attack",
+        "duration": 1.2083333730697632,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Attack",
+            "from": 0,
+            "to": 1.2083333730697632,
+            "wrapMode": 2,
+            "previousId": "2cd1c"
+          }
+        ]
+      },
+      {
+        "name": "HeavyAttack",
+        "duration": 1.7083333730697632,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "HeavyAttack",
+            "from": 0,
+            "to": 1.7083333730697632,
+            "wrapMode": 2,
+            "previousId": "0d401"
+          }
+        ]
+      },
+      {
+        "name": "Hit",
+        "duration": 0.7916666865348816,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Hit",
+            "from": 0,
+            "to": 0.7916666865348816,
+            "wrapMode": 2,
+            "previousId": "6c2ab"
+          }
+        ]
+      },
+      {
+        "name": "Death",
+        "duration": 1.5416666269302368,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Death",
+            "from": 0,
+            "to": 1.5416666269302368,
+            "wrapMode": 2,
+            "previousId": "ca7e4"
+          }
+        ]
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "116df180-9189-408a-9323-5ac1065dc309@94225",
+        "116df180-9189-408a-9323-5ac1065dc309@411fc",
+        "116df180-9189-408a-9323-5ac1065dc309@cf4f5",
+        "116df180-9189-408a-9323-5ac1065dc309@c6954",
+        "116df180-9189-408a-9323-5ac1065dc309@5e09c",
+        "116df180-9189-408a-9323-5ac1065dc309@f0990",
+        "116df180-9189-408a-9323-5ac1065dc309@9b76f",
+        "116df180-9189-408a-9323-5ac1065dc309@eb6b9",
+        "116df180-9189-408a-9323-5ac1065dc309@deb51",
+        "116df180-9189-408a-9323-5ac1065dc309@db199",
+        "116df180-9189-408a-9323-5ac1065dc309@a8b00",
+        "116df180-9189-408a-9323-5ac1065dc309@c7743",
+        "116df180-9189-408a-9323-5ac1065dc309@1a99f",
+        "116df180-9189-408a-9323-5ac1065dc309@3c43c",
+        "116df180-9189-408a-9323-5ac1065dc309@171f2",
+        "116df180-9189-408a-9323-5ac1065dc309@dcaa1",
+        "116df180-9189-408a-9323-5ac1065dc309@5f41f",
+        "116df180-9189-408a-9323-5ac1065dc309@7d129",
+        "116df180-9189-408a-9323-5ac1065dc309@9d581",
+        "116df180-9189-408a-9323-5ac1065dc309@2bf2e"
+      ],
+      "skeletons": [
+        "116df180-9189-408a-9323-5ac1065dc309@30732",
+        "116df180-9189-408a-9323-5ac1065dc309@f1394",
+        "116df180-9189-408a-9323-5ac1065dc309@75ee4",
+        "116df180-9189-408a-9323-5ac1065dc309@a72ab",
+        "116df180-9189-408a-9323-5ac1065dc309@2224c",
+        "116df180-9189-408a-9323-5ac1065dc309@62756",
+        "116df180-9189-408a-9323-5ac1065dc309@7d08b",
+        "116df180-9189-408a-9323-5ac1065dc309@b5902",
+        "116df180-9189-408a-9323-5ac1065dc309@2d5df",
+        "116df180-9189-408a-9323-5ac1065dc309@8feb8",
+        "116df180-9189-408a-9323-5ac1065dc309@ad32d",
+        "116df180-9189-408a-9323-5ac1065dc309@df8aa",
+        "116df180-9189-408a-9323-5ac1065dc309@2bf59",
+        "116df180-9189-408a-9323-5ac1065dc309@531c4",
+        "116df180-9189-408a-9323-5ac1065dc309@1c110",
+        "116df180-9189-408a-9323-5ac1065dc309@0e3d2",
+        "116df180-9189-408a-9323-5ac1065dc309@14d80",
+        "116df180-9189-408a-9323-5ac1065dc309@bf9eb",
+        "116df180-9189-408a-9323-5ac1065dc309@a3981",
+        "116df180-9189-408a-9323-5ac1065dc309@51e63"
+      ],
+      "textures": [
+        "116df180-9189-408a-9323-5ac1065dc309@7d6ab"
+      ],
+      "materials": [
+        "116df180-9189-408a-9323-5ac1065dc309@9a60d",
+        "116df180-9189-408a-9323-5ac1065dc309@e8dd4",
+        "116df180-9189-408a-9323-5ac1065dc309@7e8bd",
+        "116df180-9189-408a-9323-5ac1065dc309@7ca0d",
+        "116df180-9189-408a-9323-5ac1065dc309@0022b",
+        "116df180-9189-408a-9323-5ac1065dc309@7f6ec",
+        "116df180-9189-408a-9323-5ac1065dc309@ad02f",
+        "116df180-9189-408a-9323-5ac1065dc309@aade6",
+        "116df180-9189-408a-9323-5ac1065dc309@2d784",
+        "116df180-9189-408a-9323-5ac1065dc309@8fe75",
+        "116df180-9189-408a-9323-5ac1065dc309@d5746",
+        "116df180-9189-408a-9323-5ac1065dc309@686ff",
+        "116df180-9189-408a-9323-5ac1065dc309@10376"
+      ],
+      "scenes": [
+        "116df180-9189-408a-9323-5ac1065dc309@635ab"
+      ]
+    }
+  }
+}

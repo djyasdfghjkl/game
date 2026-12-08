@@ -1,0 +1,19 @@
+{
+  "__version__": "1.0.1",
+  "modules": {
+    "cache": {},
+    "includeModules": [
+      "base",
+      "gfx-webgl",
+      "gfx-webgl2",
+      "3d",
+      "ui",
+      "particle",
+      "physics-cannon",
+      "physics-framework",
+      "audio",
+      "tween",
+      "terrain"
+    ]
+  }
+}

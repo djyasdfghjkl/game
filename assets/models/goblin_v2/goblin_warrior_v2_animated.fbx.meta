@@ -1,0 +1,803 @@
+{
+  "ver": "2.3.14",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9",
+  "files": [
+    "__original-animation-0.bin",
+    "__original-animation-1.bin",
+    "__original-animation-10.bin",
+    "__original-animation-11.bin",
+    "__original-animation-2.bin",
+    "__original-animation-3.bin",
+    "__original-animation-4.bin",
+    "__original-animation-5.bin",
+    "__original-animation-6.bin",
+    "__original-animation-7.bin",
+    "__original-animation-8.bin",
+    "__original-animation-9.bin"
+  ],
+  "subMetas": {
+    "30732": {
+      "importer": "gltf-skeleton",
+      "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@30732",
+      "displayName": "",
+      "id": "30732",
+      "name": "UnnamedSkeleton-0.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 20
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "57146": {
+      "importer": "gltf-animation",
+      "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@57146",
+      "displayName": "",
+      "id": "57146",
+      "name": "Walk.animation",
+      "userData": {
+        "gltfIndex": 1,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.0333333015441895
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "2f6d1": {
+      "importer": "gltf-mesh",
+      "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@2f6d1",
+      "displayName": "",
+      "id": "2f6d1",
+      "name": "Cube.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 44
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "12b8b": {
+      "importer": "gltf-mesh",
+      "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@12b8b",
+      "displayName": "",
+      "id": "12b8b",
+      "name": "Torus.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 144
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a5f69": {
+      "importer": "gltf-mesh",
+      "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@a5f69",
+      "displayName": "",
+      "id": "a5f69",
+      "name": "Body_Head.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 7306
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ca8b9": {
+      "importer": "gltf-mesh",
+      "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@ca8b9",
+      "displayName": "",
+      "id": "ca8b9",
+      "name": "Goblin_Weapon_SpikedClub_Mesh.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 962
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c2696": {
+      "importer": "gltf-animation",
+      "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@c2696",
+      "displayName": "",
+      "id": "c2696",
+      "name": "Idle.animation",
+      "userData": {
+        "gltfIndex": 0,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.9666666984558105
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "9292d": {
+      "importer": "gltf-animation",
+      "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@9292d",
+      "displayName": "",
+      "id": "9292d",
+      "name": "Run.animation",
+      "userData": {
+        "gltfIndex": 2,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.6333333253860474
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "2cd1c": {
+      "importer": "gltf-animation",
+      "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@2cd1c",
+      "displayName": "",
+      "id": "2cd1c",
+      "name": "Attack.animation",
+      "userData": {
+        "gltfIndex": 3,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.1666666269302368
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "6c2ab": {
+      "importer": "gltf-animation",
+      "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@6c2ab",
+      "displayName": "",
+      "id": "6c2ab",
+      "name": "Hit.animation",
+      "userData": {
+        "gltfIndex": 4,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.699999988079071
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "ca7e4": {
+      "importer": "gltf-animation",
+      "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@ca7e4",
+      "displayName": "",
+      "id": "ca7e4",
+      "name": "Death.animation",
+      "userData": {
+        "gltfIndex": 5,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.3666666746139526
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "36c0a": {
+      "importer": "gltf-animation",
+      "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@36c0a",
+      "displayName": "",
+      "id": "36c0a",
+      "name": "Goblin_Rig|Attack.animation",
+      "userData": {
+        "gltfIndex": 6,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.1666666269302368
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "88d10": {
+      "importer": "gltf-animation",
+      "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@88d10",
+      "displayName": "",
+      "id": "88d10",
+      "name": "Goblin_Rig|Death.animation",
+      "userData": {
+        "gltfIndex": 7,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.3666666746139526
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "3d4d3": {
+      "importer": "gltf-animation",
+      "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@3d4d3",
+      "displayName": "",
+      "id": "3d4d3",
+      "name": "Goblin_Rig|Hit.animation",
+      "userData": {
+        "gltfIndex": 8,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.699999988079071
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "1114f": {
+      "importer": "gltf-animation",
+      "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@1114f",
+      "displayName": "",
+      "id": "1114f",
+      "name": "Goblin_Rig|Idle.animation",
+      "userData": {
+        "gltfIndex": 9,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.9666666984558105
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "0dafc": {
+      "importer": "gltf-animation",
+      "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@0dafc",
+      "displayName": "",
+      "id": "0dafc",
+      "name": "Goblin_Rig|Run.animation",
+      "userData": {
+        "gltfIndex": 10,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.6333333253860474
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "1ea5a": {
+      "importer": "gltf-animation",
+      "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@1ea5a",
+      "displayName": "",
+      "id": "1ea5a",
+      "name": "Goblin_Rig|Walk.animation",
+      "userData": {
+        "gltfIndex": 11,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.0333333015441895
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "f1394": {
+      "importer": "gltf-skeleton",
+      "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@f1394",
+      "displayName": "",
+      "id": "f1394",
+      "name": "UnnamedSkeleton-1.skeleton",
+      "userData": {
+        "gltfIndex": 1,
+        "jointsLength": 20
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "75ee4": {
+      "importer": "gltf-skeleton",
+      "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@75ee4",
+      "displayName": "",
+      "id": "75ee4",
+      "name": "UnnamedSkeleton-2.skeleton",
+      "userData": {
+        "gltfIndex": 2,
+        "jointsLength": 20
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a72ab": {
+      "importer": "gltf-skeleton",
+      "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@a72ab",
+      "displayName": "",
+      "id": "a72ab",
+      "name": "UnnamedSkeleton-3.skeleton",
+      "userData": {
+        "gltfIndex": 3,
+        "jointsLength": 20
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "48b02": {
+      "importer": "gltf-embeded-image",
+      "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@48b02",
+      "displayName": "",
+      "id": "48b02",
+      "name": "base_color_texture.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "7d6ab": {
+      "importer": "texture",
+      "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@7d6ab",
+      "displayName": "",
+      "id": "7d6ab",
+      "name": "base_color_texture.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@48b02"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "858a6": {
+      "importer": "gltf-material",
+      "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@858a6",
+      "displayName": "",
+      "id": "858a6",
+      "name": "M_Bronze.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9b3dc": {
+      "importer": "gltf-material",
+      "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@9b3dc",
+      "displayName": "",
+      "id": "9b3dc",
+      "name": "M_Goblin_Atlas.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5470c": {
+      "importer": "gltf-material",
+      "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@5470c",
+      "displayName": "",
+      "id": "5470c",
+      "name": "M_Wood_Handle.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1da06": {
+      "importer": "gltf-material",
+      "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@1da06",
+      "displayName": "",
+      "id": "1da06",
+      "name": "M_Leather_Tan.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0eec8": {
+      "importer": "gltf-material",
+      "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@0eec8",
+      "displayName": "",
+      "id": "0eec8",
+      "name": "M_Iron_Forged.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2f526": {
+      "importer": "gltf-scene",
+      "uuid": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@2f526",
+      "displayName": "",
+      "id": "2f526",
+      "name": "goblin_warrior_v2_animated.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "base_color_texture",
+        "uri": "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@48b02"
+      }
+    ],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "animationImportSettings": [
+      {
+        "name": "Idle",
+        "duration": 1.9666666984558105,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Idle",
+            "from": 0,
+            "to": 1.9666666984558105,
+            "wrapMode": 2,
+            "previousId": "c2696"
+          }
+        ]
+      },
+      {
+        "name": "Walk",
+        "duration": 1.0333333015441895,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Walk",
+            "from": 0,
+            "to": 1.0333333015441895,
+            "wrapMode": 2,
+            "previousId": "57146"
+          }
+        ]
+      },
+      {
+        "name": "Run",
+        "duration": 0.6333333253860474,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Run",
+            "from": 0,
+            "to": 0.6333333253860474,
+            "wrapMode": 2,
+            "previousId": "9292d"
+          }
+        ]
+      },
+      {
+        "name": "Attack",
+        "duration": 1.1666666269302368,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Attack",
+            "from": 0,
+            "to": 1.1666666269302368,
+            "wrapMode": 2,
+            "previousId": "2cd1c"
+          }
+        ]
+      },
+      {
+        "name": "Hit",
+        "duration": 0.699999988079071,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Hit",
+            "from": 0,
+            "to": 0.699999988079071,
+            "wrapMode": 2,
+            "previousId": "6c2ab"
+          }
+        ]
+      },
+      {
+        "name": "Death",
+        "duration": 1.3666666746139526,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Death",
+            "from": 0,
+            "to": 1.3666666746139526,
+            "wrapMode": 2,
+            "previousId": "ca7e4"
+          }
+        ]
+      },
+      {
+        "name": "Goblin_Rig|Attack",
+        "duration": 1.1666666269302368,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Goblin_Rig|Attack",
+            "from": 0,
+            "to": 1.1666666269302368,
+            "wrapMode": 2,
+            "previousId": "36c0a"
+          }
+        ]
+      },
+      {
+        "name": "Goblin_Rig|Death",
+        "duration": 1.3666666746139526,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Goblin_Rig|Death",
+            "from": 0,
+            "to": 1.3666666746139526,
+            "wrapMode": 2,
+            "previousId": "88d10"
+          }
+        ]
+      },
+      {
+        "name": "Goblin_Rig|Hit",
+        "duration": 0.699999988079071,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Goblin_Rig|Hit",
+            "from": 0,
+            "to": 0.699999988079071,
+            "wrapMode": 2,
+            "previousId": "3d4d3"
+          }
+        ]
+      },
+      {
+        "name": "Goblin_Rig|Idle",
+        "duration": 1.9666666984558105,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Goblin_Rig|Idle",
+            "from": 0,
+            "to": 1.9666666984558105,
+            "wrapMode": 2,
+            "previousId": "1114f"
+          }
+        ]
+      },
+      {
+        "name": "Goblin_Rig|Run",
+        "duration": 0.6333333253860474,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Goblin_Rig|Run",
+            "from": 0,
+            "to": 0.6333333253860474,
+            "wrapMode": 2,
+            "previousId": "0dafc"
+          }
+        ]
+      },
+      {
+        "name": "Goblin_Rig|Walk",
+        "duration": 1.0333333015441895,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Goblin_Rig|Walk",
+            "from": 0,
+            "to": 1.0333333015441895,
+            "wrapMode": 2,
+            "previousId": "1ea5a"
+          }
+        ]
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@2f6d1",
+        "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@12b8b",
+        "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@a5f69",
+        "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@ca8b9"
+      ],
+      "skeletons": [
+        "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@30732",
+        "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@f1394",
+        "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@75ee4",
+        "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@a72ab"
+      ],
+      "textures": [
+        "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@7d6ab"
+      ],
+      "materials": [
+        "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@858a6",
+        "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@9b3dc",
+        "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@5470c",
+        "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@1da06",
+        "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@0eec8"
+      ],
+      "scenes": [
+        "8b568c26-f478-4d13-a15d-f36f9ce2a7a9@2f526"
+      ]
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "b6bc9d9d-1bc7-4c1e-9f33-6518a14060e4",
+  "files": [],
+  "subMetas": {
+    "f797b": {
+      "importer": "gltf-mesh",
+      "uuid": "b6bc9d9d-1bc7-4c1e-9f33-6518a14060e4@f797b",
+      "displayName": "",
+      "id": "f797b",
+      "name": "GoblinBomb_Body.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 460
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0baa5": {
+      "importer": "gltf-material",
+      "uuid": "b6bc9d9d-1bc7-4c1e-9f33-6518a14060e4@0baa5",
+      "displayName": "",
+      "id": "0baa5",
+      "name": "Pyro_DarkIron.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7f152": {
+      "importer": "gltf-material",
+      "uuid": "b6bc9d9d-1bc7-4c1e-9f33-6518a14060e4@7f152",
+      "displayName": "",
+      "id": "7f152",
+      "name": "Pyro_Brass.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "25beb": {
+      "importer": "gltf-material",
+      "uuid": "b6bc9d9d-1bc7-4c1e-9f33-6518a14060e4@25beb",
+      "displayName": "",
+      "id": "25beb",
+      "name": "Pyro_Fuse.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c8158": {
+      "importer": "gltf-material",
+      "uuid": "b6bc9d9d-1bc7-4c1e-9f33-6518a14060e4@c8158",
+      "displayName": "",
+      "id": "c8158",
+      "name": "Pyro_Ember.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "378a4": {
+      "importer": "gltf-scene",
+      "uuid": "b6bc9d9d-1bc7-4c1e-9f33-6518a14060e4@378a4",
+      "displayName": "",
+      "id": "378a4",
+      "name": "goblin_bomb.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b6bc9d9d-1bc7-4c1e-9f33-6518a14060e4@f797b"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "b6bc9d9d-1bc7-4c1e-9f33-6518a14060e4@0baa5",
+        "b6bc9d9d-1bc7-4c1e-9f33-6518a14060e4@7f152",
+        "b6bc9d9d-1bc7-4c1e-9f33-6518a14060e4@25beb",
+        "b6bc9d9d-1bc7-4c1e-9f33-6518a14060e4@c8158"
+      ],
+      "scenes": [
+        "b6bc9d9d-1bc7-4c1e-9f33-6518a14060e4@378a4"
+      ]
+    }
+  }
+}
